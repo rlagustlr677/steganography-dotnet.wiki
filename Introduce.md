@@ -1,2 +1,2 @@
 Welcome to the steganography-dotnet wiki!
-팀원 소개# ## ### # 
+팀원 소개
