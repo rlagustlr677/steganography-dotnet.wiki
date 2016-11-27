@@ -1,2 +1,12 @@
-Welcome to the steganography-dotnet wiki!
-각 팀원소개
+# 5조 Let's contributor
+
+***
+
+### 이준환(조장)
+
+김현식(조원)
+
+강승연(조원)
+
+
+우리조는 프로젝트를 하며 앞으로 배울 스테가노 그래피에 대한 이해도를 더욱 높일수 있는 주제를 선정하였습니다.
