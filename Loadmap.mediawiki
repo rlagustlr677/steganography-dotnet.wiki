@@ -1,9 +1,8 @@
 ==Overview==
 *우리는 이러이러한 점을 바꾸었다.
 
-===Warning===
+===Notice===
 *원작자는 suadev씨이다.
-
 
 ==Implemented==
 
