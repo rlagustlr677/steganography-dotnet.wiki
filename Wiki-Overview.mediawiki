@@ -334,7 +334,7 @@ Popular Content로 가장 많은 조회가 일어난 항목을 보는 것입니�
 우리팀 Let's contributor는 라이센스를 적용하였습니다. 그리고 팀원간에 소통을 게시판으로 하였습니다.
 또한 터키인(원작자)와도 소통을 하였고, Readme를 한영버전으로 작성하여 누구든 읽을 수 있게 하였습니다.
 
-==4.4 기능제안 및 구현==
+==4.4 제안 및 구현==
 {| class="wikitable"
 |+ style="caption-side:bottom; color:#e76700;"|''Proposal list''
 |-
